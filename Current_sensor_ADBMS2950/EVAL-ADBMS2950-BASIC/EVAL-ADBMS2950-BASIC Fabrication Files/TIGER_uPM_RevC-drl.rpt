@@ -1,0 +1,29 @@
+Drill report for C:/Users/PWilhelm/source/repos/Kicad/KiCad_Boards/Tiger/EVAL-ADBMS2950-BASIC-REV02/TIGER_uPM_RevC.kicad_pcb
+Created on 9/21/2021 6:09:28 PM
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  In1.Cu                    in1
+    L3 :  In2.Cu                    in2
+    L4 :  B.Cu                      back
+
+
+Drill file 'TIGER_uPM_RevC-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.200mm  0.0079"  (379 holes)
+    T2  0.800mm  0.0315"  (3 holes)
+    T3  0.900mm  0.0354"  (64 holes)
+    T4  1.001mm  0.0394"  (8 holes)
+
+    Total plated holes count 454
+
+
+Drill file 'TIGER_uPM_RevC-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  1.152mm  0.0454"  (6 holes)
+    T2  4.750mm  0.1870"  (8 holes)
+
+    Total unplated holes count 14
