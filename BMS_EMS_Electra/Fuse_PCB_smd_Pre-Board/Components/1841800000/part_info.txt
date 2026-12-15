@@ -1,0 +1,9 @@
+Manufacturer=Weidmüller
+PartNumber=1841800000
+PartCategory=Connector
+PackageCategory=Other
+PinCount=19
+Version=7.3
+Released=2021-09-27 13:22:59
+Downloaded=2026-12-15 00:06:52
+3D=Y

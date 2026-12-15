@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 1841800000
+D PCB connector (board connection), 160 V, 15 A, Pitch in mm: 3.50, Number of poles: 19, THT/THR solder connection, Box
+K
+F 
+$ENDCMP
+#
+#End Doc Library

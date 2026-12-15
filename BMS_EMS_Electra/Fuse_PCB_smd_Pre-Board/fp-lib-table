@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "KiCad") (type "KiCad") (uri "${KIPRJMOD}/Components/1841800000/KiCad") (options "") (descr ""))
+)

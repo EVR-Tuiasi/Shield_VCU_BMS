@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '1841800000'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Weidmuller", "1841800000" (!) = "", "1841800000", "Other", "470-1841800000", "https://www.mouser.co.uk/ProductDetail/Weidmuller/1841800000?qs=WJDKaGZ8K%252B7rPiNobOzZXw%3D%3D", "PCB connector (board connection), 160 V, 15 A, Pitch in mm: 3.50, Number of poles: 19, THT/THR solder connection, Box", "", "7.5 mm"
+END_PART
+
+END.
