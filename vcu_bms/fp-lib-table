@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Molex_CAN") (type "KiCad") (uri "${KIPRJMOD}/Components/Molex_CAN") (options "") (descr ""))
+	(lib (name "Connector_THT_Wurth") (type "KiCad") (uri "${KIPRJMOD}/Components/Wurth_Conn_Supply/KiCad_WR-NPC2 (rev26b)/footprints/Connector_THT_Wurth.pretty") (options "") (descr ""))
+)
