@@ -4621,6 +4621,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "symbols:626004220101"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(hide yes)
 			)
@@ -11649,18 +11652,19 @@
 	)
 	(symbol
 		(lib_id "symbols:626004220101")
-		(at 17.78 172.72 0)
+		(at 16.51 189.23 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "5dde87ac-ffd8-410f-810c-1a3b81c82382")
 		(property "Reference" "J11"
-			(at 21.59 171.4499 0)
+			(at 20.32 187.9599 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11671,7 +11675,7 @@
 			)
 		)
 		(property "Value" "626004220101"
-			(at 30.48 149.86 0)
+			(at 29.21 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11683,7 +11687,7 @@
 			)
 		)
 		(property "Footprint" "Connector_THT_Wurth:J_Wurth_WR-NPC2_626004220101"
-			(at 30.48 152.4 0)
+			(at 29.21 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11695,7 +11699,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/626004220101.pdf?ki"
-			(at 30.48 154.94 0)
+			(at 29.21 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11707,7 +11711,7 @@
 			)
 		)
 		(property "Description" "Male Header Dual Row  NEW"
-			(at 17.78 172.72 0)
+			(at 16.51 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11718,7 +11722,7 @@
 			)
 		)
 		(property "Manufacturer" "Wurth Elektronik"
-			(at 30.48 157.48 0)
+			(at 29.21 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11730,7 +11734,7 @@
 			)
 		)
 		(property "Manufacturer URL" "https://www.we-online.com"
-			(at 30.48 160.02 0)
+			(at 29.21 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11742,7 +11746,7 @@
 			)
 		)
 		(property "Created Date" "20260121"
-			(at 30.48 162.56 0)
+			(at 29.21 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11754,7 +11758,7 @@
 			)
 		)
 		(property "Series" "WR-NPC2"
-			(at 30.48 165.1 0)
+			(at 29.21 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11766,7 +11770,7 @@
 			)
 		)
 		(property "Part Number" "626004220101"
-			(at 30.48 167.64 0)
+			(at 29.21 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11778,7 +11782,7 @@
 			)
 		)
 		(property "Mounting Technology" "THT"
-			(at 30.48 170.18 0)
+			(at 29.21 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11790,7 +11794,7 @@
 			)
 		)
 		(property "IR (A)" "6.5"
-			(at 30.48 172.72 0)
+			(at 29.21 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11802,7 +11806,7 @@
 			)
 		)
 		(property "Pins (pcs)" "4"
-			(at 30.48 175.26 0)
+			(at 29.21 191.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11814,7 +11818,7 @@
 			)
 		)
 		(property "Pitch (mm)" "2.5"
-			(at 30.48 177.8 0)
+			(at 29.21 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11826,7 +11830,7 @@
 			)
 		)
 		(property "Type" "Vertical"
-			(at 30.48 180.34 0)
+			(at 29.21 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11838,7 +11842,7 @@
 			)
 		)
 		(property "Polarity" "4"
-			(at 30.48 182.88 0)
+			(at 29.21 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11850,7 +11854,7 @@
 			)
 		)
 		(property "Mates with" "626004230808"
-			(at 30.48 185.42 0)
+			(at 29.21 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11861,8 +11865,8 @@
 				(justify left)
 			)
 		)
-		(property "Critical Parameter" "6.5A 4pins 2.5mm"
-			(at 21.59 173.9899 0)
+		(property "Critical Parameter" "NXP 3D"
+			(at 20.32 189.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
